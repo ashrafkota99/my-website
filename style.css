@@ -34,19 +34,37 @@ h1 {
 }
 
 /* Dark Mode - لما الموقع يقلب أسود */
+/* Day 15 - Dark Mode */
 body.dark-mode {
     background-color: #121212;
     color: white;
 }
 
-body.dark-mode .box {
+body.dark-mode .navbar {
     background-color: #1e1e1e;
-    color: white;
 }
+
+body.dark-mode .card,
+body.dark-mode .container {
+    background-color: #272626ec;
+    color: rgb(249, 244, 244);
+}
+
 
 body.dark-mode h1,
 body.dark-mode h3,
 body.dark-mode p {
+    color: rgb(246, 242, 242);
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #2a2a2a;
+    color: white;
+    border: 1px solid #444;
+}
+body.dark-mode .box {
+    background-color: #1e1e1e;
     color: white;
 }
 
@@ -148,7 +166,7 @@ td {
     border-radius: 12px;
     padding: 15px;
     width: 250px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 8px rgba(141, 2, 2, 0.801);
     transition: 0.3s;
     text-align: left;
 }
