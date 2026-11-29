@@ -13,18 +13,8 @@ let myForm = document.getElementById("contactForm");
             msg.style.fontWeight = "bold";
             myForm.reset();
         });
-        let darkBtn = document.getElementById("darkBtn");
-
-        darkBtn.addEventListener("click", function () {
-            document.body.classList.toggle("dark-mode");
-
-            if (document.body.classList.contains("dark-mode")) {
-                darkBtn.textContent = "☀️ Light Mode";
-            } else {
-                darkBtn.textContent = "🌙 Dark Mode";
-            }
-        });// Day 15 - Dark Mode with Save
-        darkBtn = document.getElementById('dark-mode-btn');
+        // Day 15 - Dark Mode with Save
+const darkBtn = document.getElementById('dark-mode-btn');
 
 // 1. لما الصفحة تفتح، شوف كان مختار ايه قبل كده
 if (localStorage.getItem('theme') === 'dark') {
@@ -43,4 +33,22 @@ darkBtn.addEventListener('click', function() {
     }
 });
 
-        
+        // Day 16 - Back to Top
+        const backToTopBtn = document.getElementById('back-to-top');
+
+// 1. لما تعمل Scroll، اظهر الزرار أو اخفيه
+    window.addEventListener('scroll', function() {
+    if (window.scrollY > 300) {
+        backToTopBtn.style.display = 'block';
+    } else {
+        backToTopBtn.style.display = 'none';
+    }
+});
+
+// 2. لما تدوس عليه، اطلع فوق بنعومة
+        backToTopBtn.addEventListener('click', function() {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+});
