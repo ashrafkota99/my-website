@@ -268,10 +268,30 @@ p {
     #nav-links.show {
         display: flex;
     }
+/* FIX أخير - إلغاء النقط واللون الأزرق */
+nav ul#nav-links,
+nav ul#nav-links li,
+nav ul#nav-links li a {
+    list-style: none !important;
+    list-style-type: none !important;
+    background: none !important;
+    background-color: transparent !important;
+    color: white !important;
+    text-decoration: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
 
-    #nav-links li {
-        margin: 10px 0;
-    }
+nav ul#nav-links {
+    padding: 0 !important;
+    margin: 10px 0 0 0 !important;
+}
+
+nav ul#nav-links li::before,
+nav ul#nav-links li::marker {
+    content: "" !important;
+    display: none !important;
+}
 }
 /* Smooth Scrolling */
 html {
