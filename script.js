@@ -52,3 +52,20 @@ darkBtn.addEventListener('click', function() {
         behavior: 'smooth'
     });
 });
+
+// Day 17 - Hamburger Menu
+const menuBtn = document.getElementById('menu-btn');
+const navLinks = document.getElementById('nav-links');
+
+if (menuBtn) {
+    menuBtn.addEventListener('click', function() {
+        navLinks.classList.toggle('show');
+    });
+
+    // لما تدوس على لينك، اقفل القايمة
+    navLinks.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+            navLinks.classList.remove('show');
+        });
+    });
+}
