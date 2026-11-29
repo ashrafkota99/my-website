@@ -232,82 +232,46 @@ p {
 }
 
 /* للموبايل */
+/* Day 17 - Hamburger Menu */
+#menu-btn {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+}
+
+/* على الشاشات الصغيرة بس */
 @media (max-width: 768px) {
-    .box {
-        width: 95%;
-        padding: 10px;
+    #menu-btn {
+        display: block;
     }
-    table {
-        width: 100%;
-        font-size: 14px;
-    }
-    img {
-        width: 150px;
-    }
-    input, textarea, .skill-bar {
-        width: 95%;
-    }
-    .navbar {
+
+    #nav-links {
+        display: none;
         flex-direction: column;
-        gap: 15px;
-        padding: 15px;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        text-align: center;
+        padding: 20px 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
     }
 
-    .nav-links {
+    body.dark-mode #nav-links {
+        background-color: #1a1a1a;
+    }
+
+    #nav-links.show {
         display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
     }
 
-    .nav-links a {
-        margin-left: 0;
-        font-size: 14px;
+    #nav-links li {
+        margin: 10px 0;
     }
-
-    .container {
-        padding: 15px;
-    }
-
-    .profile-img {
-        width: 130px;
-        height: 130px;
-    }
-
-    h1 {
-        font-size: 26px;
-    }
-
-}
-
-/* Navbar */
-.navbar {
-    background-color: #1a1a1a;
-    color: white;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 30px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.logo {
-    font-size: 22px;
-    font-weight: bold;
-    color: #25D366;
-}
-
-.nav-links a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-    font-weight: bold;
-}
-
-.nav-links a:hover {
-    color: #25D366;
 }
 /* Smooth Scrolling */
 html {
