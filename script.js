@@ -6,13 +6,13 @@
 let myForm = document.getElementById("contactForm");
         let msg = document.getElementById("successMsg");
 
-        myForm.addEventListener("submit", function (event) {
-            event.preventDefault();
-            msg.textContent = "Message Sent Successfully! ✅ I will reply soon.";
-            msg.style.color = "green";
-            msg.style.fontWeight = "bold";
-            myForm.reset();
-        });
+        // myForm.addEventListener("submit", function (event) {
+        //     event.preventDefault();
+        //     msg.textContent = "Message Sent Successfully! ✅ I will reply soon.";
+        //     msg.style.color = "green";
+        //     msg.style.fontWeight = "bold";
+        //     myForm.reset();
+        // });
         // Day 15 - Dark Mode with Save
 const darkBtn = document.getElementById('dark-mode-btn');
 
@@ -53,19 +53,3 @@ darkBtn.addEventListener('click', function() {
     });
 });
 
-// Day 17 - Hamburger Menu
-const menuBtn = document.getElementById('menu-btn');
-const navLinks = document.getElementById('nav-links');
-
-if (menuBtn) {
-    menuBtn.addEventListener('click', function() {
-        navLinks.classList.toggle('show');
-    });
-
-    // لما تدوس على لينك، اقفل القايمة
-    navLinks.querySelectorAll('a').forEach(function(link) {
-        link.addEventListener('click', function() {
-            navLinks.classList.remove('show');
-        });
-    });
-}
