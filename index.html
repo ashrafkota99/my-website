@@ -124,18 +124,21 @@
                 <span>✉️</span> Email
             </a>
         </div>
-        <form action="https://formsubmit.co/ashrafkota99@gmail.com" method="POST">
+        <form id="contact-form">
             <input type="text" name="name" placeholder="Your Name" required>
             <input type="email" name="email" placeholder="Your Email" required>
             <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" id="send-btn">Send</button>
 
-            <!-- دي بتخلي الرسالة توصل من غير ما يفتح صفحة تانية -->
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_next"
-                value="https://ashrafkota99.github.io/Portfolio-Website-Using-HTML-CSS-JS/?sent=true">
-
-            <button type="submit">Send</button>
+            <!-- دي رسالة النجاح، مستخبية في الأول -->
+            <p id="form-success"
+                style="display:none; color: #00e676; font-weight: bold; text-align: center; margin-top: 15px; font-size: 17px;">
+                ✅ Thank you! Your message was sent successfully. I'll reply soon!
+            </p>
+            <p id="form-error"
+                style="display:none; color: #ff5252; font-weight: bold; text-align: center; margin-top: 15px;">
+                ❌ Oops! Something went wrong, please try again.
+            </p>
         </form>
     </div>
     <hr>
