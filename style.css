@@ -204,7 +204,7 @@ input, textarea {
     border: 1px solid #ccc;
     border-radius: 5px;
     width: 80%;
-    height: 100px;
+    height: 20px;
 }
 input:hover {
     background-color: rgb(240, 240, 82);
@@ -425,4 +425,76 @@ body.dark-mode nav {
         font-size: 20px !important;
         padding: 12px 0 !important;
     }
+}
+
+/* Day 19 - تظبيط Contact Form */
+#contact form,
+.contact form,
+form {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important;
+    width: 100% !important;
+    max-width: 600px !important;
+    margin: 0 auto !important;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact input,
+.contact input {
+    width: 100% !important;
+    height: 50px !important;
+    min-height: 50px !important;
+    max-height: 50px !important;
+    padding: 10px 15px !important;
+    font-size: 16px !important;
+    border: 1px solid #ddd !important;
+    border-radius: 8px !important;
+    box-sizing: border-box !important;
+    background-color: white !important;
+    color: #333 !important;
+}
+
+#contact textarea,
+.contact textarea,
+#contact textarea#message {
+    width: 100% !important;
+    height: 120px !important;
+    min-height: 120px !important;
+    padding: 12px 15px !important;
+    font-size: 16px !important;
+    border: 1px solid #ddd !important;
+    border-radius: 8px !important;
+    box-sizing: border-box !important;
+    resize: vertical !important;
+    background-color: white !important;
+    color: #333 !important;
+}
+
+/* زرار Send Message */
+#contact button,
+#contact input[type="submit"],
+.contact button {
+    height: 50px !important;
+    background-color: #007bff !important;
+    color: white !important;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    border: none !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+}
+
+/* Dark Mode للفورم */
+body.dark-mode #contact input,
+body.dark-mode #contact textarea {
+    background-color: #2a2a2a !important;
+    border-color: #444 !important;
+    color: white !important;
+}
+
+body.dark-mode #contact input::placeholder,
+body.dark-mode #contact textarea::placeholder {
+    color: #aaa !important;
 }
