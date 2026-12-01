@@ -531,7 +531,20 @@ body.dark-mode #contact textarea::placeholder {
     transform: translateY(-3px) !important;
     box-shadow: 0 5px 15px rgba(0,0,0,0.3) !important;
 }
-/* Day 24 - Hamburger Menu */
+/* Day 24 - Fix Hamburger Position */
+.header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 10px 15px !important;
+    background: #111 !important;
+    z-index: 1000 !important;
+}
+
 #menu-icon {
     font-size: 28px;
     cursor: pointer;
@@ -541,27 +554,23 @@ body.dark-mode #contact textarea::placeholder {
 
 @media (max-width: 768px) {
     #menu-icon { display: block !important; }
-    
+
     .navbar {
         position: absolute !important;
         top: 100% !important;
         left: 0 !important;
         width: 100% !important;
-        padding: 15px 3% !important;
+        padding: 15px !important;
         background: #111 !important;
         border-top: 1px solid #333;
         display: none !important;
         flex-direction: column !important;
-        text-align: center !important;
+        align-items: center !important;
         gap: 15px !important;
-        z-index: 1000;
     }
     .navbar.active {
         display: flex !important;
     }
-    .navbar a {
-        font-size: 18px !important;
-        padding: 10px 0 !important;
-        display: block !important;
-    }
+    /* عشان المحتوى ميتغطاش بالهيدر */
+    body { padding-top: 60px !important; }
 }
