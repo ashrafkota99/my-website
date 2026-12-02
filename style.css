@@ -574,3 +574,14 @@ body.dark-mode #contact textarea::placeholder {
     /* عشان المحتوى ميتغطاش بالهيدر */
     body { padding-top: 60px !important; }
 }
+
+/* Day 26 - Scroll Reveal Animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
