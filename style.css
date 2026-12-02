@@ -585,3 +585,7 @@ body.dark-mode #contact textarea::placeholder {
     opacity: 1;
     transform: translateY(0);
 }
+/* Fix Project Text in Dark Mode */
+.project-card p, .project-card h3 {
+    color: #222 !important;
+}
