@@ -138,7 +138,7 @@ td {
 }
 
 .skill-fill {
-     width: 0;
+    width: 0;
     height: 100%;
     display: flex;
     align-items: center;
@@ -594,4 +594,37 @@ body.dark-mode #contact textarea::placeholder {
 /* Fix Project Text in Dark Mode */
 .project-card p, .project-card h3 {
     color: #222 !important;
+}
+/* Day 28 - Footer */
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #111;
+    color: #fff;
+    border-top: 2px solid #00ff88;
+}
+.footer .socials {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin: 15px 0;
+}
+.footer .socials a {
+    color: #00ff88;
+    text-decoration: none;
+    font-weight: bold;
+}
+.footer .socials a:hover {
+    color: #fff;
+}
+.back-top {
+    display: inline-block;
+    margin-top: 10px;
+    color: #fff;
+    text-decoration: none;
+    background: #00ff88;
+    color: #000;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
 }
