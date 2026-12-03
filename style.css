@@ -128,19 +128,26 @@ td {
 }
 
 /* Skills */
+/* Day 27 - Animated Skill Bars */
+
 .skill-bar {
-    background-color: #ddd;
+    background: #333;
     border-radius: 10px;
     overflow: hidden;
-    margin: 5px auto 15px auto;
-    width: 80%;
+    height: 25px;
 }
 
 .skill-fill {
-    color: white;
-    padding: 5px;
-    font-weight: bold;
-    text-align: right;
+     width: 0 !important;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 8px;
+    color: #fff;
+    font-size: 13px;
+    transition: width 1.5s ease;
+    background: #00ff88;
 }
 
 .skill-fill.html {
