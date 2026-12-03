@@ -628,3 +628,8 @@ body.dark-mode #contact textarea::placeholder {
     border-radius: 20px;
     font-weight: bold;
 }
+.cv-btn {
+    background: #00ff88 !important;
+    color: #000 !important;
+    font-weight: bold;
+}
