@@ -138,6 +138,6 @@ const skillsObserver = new IntersectionObserver((entries) => {
             entry.target.style.width = entry.target.dataset.width;
         }
     });
-}, { threshold: 0.5 });
+}, { threshold: 0.1 });
 
 fills.forEach(fill => skillsObserver.observe(fill));
