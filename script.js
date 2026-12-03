@@ -129,3 +129,15 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.15 });
 
 reveals.forEach(el => observer.observe(el));
+
+// Day 27 - Animate Skill Bars
+const fills = document.querySelectorAll('.skill-fill');
+const skillsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.width = entry.target.dataset.width;
+        }
+    });
+}, { threshold: 0.5 });
+
+fills.forEach(fill => skillsObserver.observe(fill));
